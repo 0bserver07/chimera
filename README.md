@@ -4,6 +4,8 @@
 
 **An open-source Python framework for building coding agents.** Pick your provider, pick your tools, pick your loop. Chimera wires them together. Recreate SWE-Agent, Aider, Cline, or Codex in a few lines, or design something entirely new.
 
+> **Continuation** — current development is [Pacenote](https://github.com/0bserver07/pacenote) at [pacenote.run](https://pacenote.run). This repository stays Chimera.
+
 ```bash
 pip install chimera-run
 chimera mink                        # TUI-first coding agent
